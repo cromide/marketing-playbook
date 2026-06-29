@@ -4,96 +4,101 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Marketing Playbook · 마케팅 자료 수집</title>
-  <meta name="description" content="마케팅을 어떻게 하는지 사례·전략·자료를 수집하고 정리하는 공개 플레이북." />
+  <meta name="description" content="마케팅을 어떻게 하는지 사례·전략·자료를 수집하고 정리하는 공개 플레이북. 누구나 본문을 편집할 수 있습니다." />
+  <!-- ⚠️ 헤더/푸터/디자인은 이 파일에 고정되어 있습니다. 본문 내용은 content.md 에서 수정하세요. -->
   <style>
-    :root {
-      --bg: #0f1115;
-      --card: #181b22;
-      --accent: #ff6a00;
-      --text: #e7e9ee;
-      --muted: #9aa0ac;
-      --border: #262a33;
+    :root{
+      --bg:#0f1115; --card:#181b22; --accent:#ff6a00; --text:#e7e9ee;
+      --muted:#9aa0ac; --border:#262a33;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-      background: var(--bg); color: var(--text); line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+      background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased;
     }
-    .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
-    header {
-      background: linear-gradient(135deg, #1a1d24 0%, #0f1115 100%);
-      border-bottom: 3px solid var(--accent);
-      padding: 72px 0 56px;
+    .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+    /* ===== 고정 헤더 ===== */
+    header{
+      background:linear-gradient(135deg,#1a1d24 0%,#0f1115 100%);
+      border-bottom:3px solid var(--accent);padding:64px 0 48px;position:relative;
     }
-    .badge {
-      display: inline-block; font-size: 13px; letter-spacing: .12em; text-transform: uppercase;
-      color: var(--accent); border: 1px solid var(--accent); border-radius: 999px;
-      padding: 4px 14px; margin-bottom: 20px;
+    .badge{
+      display:inline-block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;
+      color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:4px 14px;margin-bottom:18px;
     }
-    h1 { font-size: 42px; line-height: 1.15; margin-bottom: 16px; }
-    h1 span { color: var(--accent); }
-    .lead { font-size: 18px; color: var(--muted); max-width: 620px; }
-    main { padding: 56px 0 80px; }
-    h2 { font-size: 24px; margin: 40px 0 18px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
-    .card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
-      padding: 22px; transition: border-color .2s, transform .2s;
+    h1{font-size:40px;line-height:1.15;margin-bottom:14px}
+    h1 span{color:var(--accent)}
+    .lead{font-size:18px;color:var(--muted);max-width:620px}
+    .edit-btn{
+      display:inline-flex;align-items:center;gap:8px;margin-top:24px;
+      background:var(--accent);color:#fff;font-weight:600;font-size:15px;
+      padding:11px 20px;border-radius:8px;text-decoration:none;transition:opacity .2s;
     }
-    .card:hover { border-color: var(--accent); transform: translateY(-2px); }
-    .card h3 { font-size: 17px; margin-bottom: 8px; }
-    .card p { font-size: 14px; color: var(--muted); }
-    ul.notes { list-style: none; }
-    ul.notes li {
-      background: var(--card); border: 1px solid var(--border); border-left: 3px solid var(--accent);
-      border-radius: 8px; padding: 14px 18px; margin-bottom: 10px; font-size: 15px;
+    .edit-btn:hover{opacity:.88}
+    .edit-hint{display:block;margin-top:10px;font-size:13px;color:var(--muted)}
+    /* ===== 본문(편집 가능 영역) ===== */
+    main{padding:48px 0 72px}
+    #content h2{font-size:25px;margin:40px 0 16px;padding-top:8px}
+    #content h3{font-size:19px;margin:28px 0 12px}
+    #content p{margin:12px 0}
+    #content ul,#content ol{margin:12px 0 12px 22px}
+    #content li{margin:6px 0}
+    #content blockquote{
+      border-left:3px solid var(--accent);background:var(--card);
+      padding:12px 18px;margin:16px 0;color:var(--muted);border-radius:0 8px 8px 0;
     }
-    ul.notes li b { color: var(--text); }
-    footer { border-top: 1px solid var(--border); padding: 28px 0; color: var(--muted); font-size: 14px; }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .empty { color: var(--muted); font-style: italic; font-size: 14px; }
+    #content code{background:#23262e;padding:2px 6px;border-radius:4px;font-size:.9em}
+    #content hr{border:none;border-top:1px solid var(--border);margin:28px 0}
+    #content a{color:var(--accent)}
+    .loading{color:var(--muted);font-style:italic}
+    /* ===== 고정 푸터 ===== */
+    footer{
+      border-top:1px solid var(--border);padding:28px 0;color:var(--muted);font-size:14px;
+    }
+    footer a{color:var(--accent);text-decoration:none}
+    footer a:hover{text-decoration:underline}
+    .foot-edit{margin-top:8px}
   </style>
 </head>
 <body>
+  <!-- ███ 고정 헤더 (편집 불가) ███ -->
   <header>
     <div class="wrap">
       <span class="badge">Marketing Playbook</span>
       <h1>마케팅을 <span>어떻게</span> 하는가</h1>
       <p class="lead">효과적인 마케팅 전략·채널·사례·자료를 한곳에 수집하고 정리하는 공개 플레이북입니다.</p>
+      <a class="edit-btn" href="https://github.com/cromide/marketing-playbook/edit/main/content.md" target="_blank" rel="noopener">
+        ✏️ 본문 편집하기
+      </a>
+      <span class="edit-hint">버튼을 누르면 GitHub 편집 화면이 열립니다. 쓰기 권한이 없으면 자동으로 fork 후 변경 제안(PR)이 만들어집니다.</span>
     </div>
   </header>
 
+  <!-- ▼▼▼ 본문: content.md 의 내용이 여기에 렌더링됩니다 (편집 가능) ▼▼▼ -->
   <main class="wrap">
-    <h2>📂 수집 카테고리</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>🎯 전략 &amp; 포지셔닝</h3>
-        <p>타깃 정의, 가치 제안, 메시징, 브랜드 포지셔닝 프레임워크.</p>
-      </div>
-      <div class="card">
-        <h3>📣 채널 &amp; 캠페인</h3>
-        <p>SNS, 콘텐츠, 검색, 이메일, 인플루언서 등 채널별 실행 방법.</p>
-      </div>
-      <div class="card">
-        <h3>📊 데이터 &amp; 그로스</h3>
-        <p>퍼널, 전환율, A/B 테스트, 리텐션, 분석 지표.</p>
-      </div>
-      <div class="card">
-        <h3>💡 사례 &amp; 레퍼런스</h3>
-        <p>성공/실패 캠페인 사례, 벤치마크, 영감을 주는 레퍼런스.</p>
-      </div>
-    </div>
-
-    <h2>🗂 수집 노트</h2>
-    <ul class="notes">
-      <li class="empty">아직 수집된 자료가 없습니다. <code>notes/</code> 폴더에 마크다운으로 추가하거나 이 목록을 채워주세요.</li>
-    </ul>
+    <div id="content"><p class="loading">본문을 불러오는 중…</p></div>
   </main>
+  <!-- ▲▲▲ 본문 끝 ▲▲▲ -->
 
+  <!-- ███ 고정 푸터 (편집 불가) ███ -->
   <footer class="wrap">
-    <p>Marketing Playbook · 공개 수집 저장소 · <a href="https://github.com/cromide/marketing-playbook">GitHub</a></p>
+    <p>Marketing Playbook · 공개 수집 저장소 · <a href="https://github.com/cromide/marketing-playbook" target="_blank" rel="noopener">GitHub</a></p>
+    <p class="foot-edit">이 페이지는 누구나 편집할 수 있습니다 → <a href="https://github.com/cromide/marketing-playbook/edit/main/content.md" target="_blank" rel="noopener">본문 수정하기</a></p>
   </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script>
+    // content.md 를 불러와 본문에 렌더링한다. 캐시 우회를 위해 타임스탬프 쿼리 추가.
+    fetch('content.md?t=' + Date.now())
+      .then(function(r){ if(!r.ok) throw new Error(r.status); return r.text(); })
+      .then(function(md){
+        document.getElementById('content').innerHTML = marked.parse(md);
+      })
+      .catch(function(e){
+        document.getElementById('content').innerHTML =
+          '<p class="loading">본문을 불러오지 못했습니다 (' + e.message + '). ' +
+          '<a href="content.md">content.md</a> 를 확인하세요.</p>';
+      });
+  </script>
 </body>
 </html>
