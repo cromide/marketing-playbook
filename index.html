@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marketing Playbook · 마케팅 자료 수집</title>
+  <meta name="description" content="마케팅을 어떻게 하는지 사례·전략·자료를 수집하고 정리하는 공개 플레이북." />
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #181b22;
+      --accent: #ff6a00;
+      --text: #e7e9ee;
+      --muted: #9aa0ac;
+      --border: #262a33;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+    header {
+      background: linear-gradient(135deg, #1a1d24 0%, #0f1115 100%);
+      border-bottom: 3px solid var(--accent);
+      padding: 72px 0 56px;
+    }
+    .badge {
+      display: inline-block; font-size: 13px; letter-spacing: .12em; text-transform: uppercase;
+      color: var(--accent); border: 1px solid var(--accent); border-radius: 999px;
+      padding: 4px 14px; margin-bottom: 20px;
+    }
+    h1 { font-size: 42px; line-height: 1.15; margin-bottom: 16px; }
+    h1 span { color: var(--accent); }
+    .lead { font-size: 18px; color: var(--muted); max-width: 620px; }
+    main { padding: 56px 0 80px; }
+    h2 { font-size: 24px; margin: 40px 0 18px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 22px; transition: border-color .2s, transform .2s;
+    }
+    .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .card h3 { font-size: 17px; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: var(--muted); }
+    ul.notes { list-style: none; }
+    ul.notes li {
+      background: var(--card); border: 1px solid var(--border); border-left: 3px solid var(--accent);
+      border-radius: 8px; padding: 14px 18px; margin-bottom: 10px; font-size: 15px;
+    }
+    ul.notes li b { color: var(--text); }
+    footer { border-top: 1px solid var(--border); padding: 28px 0; color: var(--muted); font-size: 14px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .empty { color: var(--muted); font-style: italic; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <span class="badge">Marketing Playbook</span>
+      <h1>마케팅을 <span>어떻게</span> 하는가</h1>
+      <p class="lead">효과적인 마케팅 전략·채널·사례·자료를 한곳에 수집하고 정리하는 공개 플레이북입니다.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h2>📂 수집 카테고리</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>🎯 전략 &amp; 포지셔닝</h3>
+        <p>타깃 정의, 가치 제안, 메시징, 브랜드 포지셔닝 프레임워크.</p>
+      </div>
+      <div class="card">
+        <h3>📣 채널 &amp; 캠페인</h3>
+        <p>SNS, 콘텐츠, 검색, 이메일, 인플루언서 등 채널별 실행 방법.</p>
+      </div>
+      <div class="card">
+        <h3>📊 데이터 &amp; 그로스</h3>
+        <p>퍼널, 전환율, A/B 테스트, 리텐션, 분석 지표.</p>
+      </div>
+      <div class="card">
+        <h3>💡 사례 &amp; 레퍼런스</h3>
+        <p>성공/실패 캠페인 사례, 벤치마크, 영감을 주는 레퍼런스.</p>
+      </div>
+    </div>
+
+    <h2>🗂 수집 노트</h2>
+    <ul class="notes">
+      <li class="empty">아직 수집된 자료가 없습니다. <code>notes/</code> 폴더에 마크다운으로 추가하거나 이 목록을 채워주세요.</li>
+    </ul>
+  </main>
+
+  <footer class="wrap">
+    <p>Marketing Playbook · 공개 수집 저장소 · <a href="https://github.com/cromide/marketing-playbook">GitHub</a></p>
+  </footer>
+</body>
+</html>
